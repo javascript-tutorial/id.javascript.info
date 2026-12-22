@@ -10,9 +10,9 @@ Variabel digunakan untuk menyimpan informasi ini.
 
 [Variabel](https://en.wikipedia.org/wiki/Variable_(computer_science)) ialah "simpanan bernama" untuk data. Kita bisa memakainya untuk menyimpan barang, pengunjung, dan data lain.
 
-Untuk membuat variabel di JavaScript, gunakan katakunci `let`.
+Untuk membuat variabel di JavaScript, gunakan kata kunci `let`.
 
-Pernyataan di bawah membuat (dengan kata lain: *declares* or *defines*) variabel dengan nama "message":
+Pernyataan berikut mendeklarasikan sebuah variabel bernama `message`:
 
 ```js
 let message;
